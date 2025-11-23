@@ -1,0 +1,9 @@
+loan_id,borrower,sector,region,credit_rating,financed_emissions,potential_loss
+L101,UltraTech Cement,Steel-Cement,Industrial,BB,820.5,190.3
+L102,Aditya Birla,Aluminium,Coastal,BBB,670.2,140.8
+L103,Tata Consultancy Services,IT,Urban,AAA,220.3,30.5
+L104,NTPC Ltd,Power Generation,Coastal,A,950.1,210.4
+L105,HDFC Bank,Finance,Urban,AA,310.7,45.6
+L106,JSW Steel,Steel,Industrial,BB,780.6,170.2
+L107,Infosys,IT,Urban,AA,180.4,25.9
+L108,ONGC,Oil & Gas,Coastal,BBB,710.3,155.0

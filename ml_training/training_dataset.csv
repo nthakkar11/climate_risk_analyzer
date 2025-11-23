@@ -1,0 +1,21 @@
+loanId,borrower,sector,region,creditRating,loanAmount
+L001,GreenTech Agro,Agriculture,South,A,350000
+L002,HydroBuild Infra,Construction,North,B,900000
+L003,Metro Motors,Automobile,East,C,450000
+L004,FutureSteel Ltd,Steel-Cement,West,B,1200000
+L005,Sunrise Foods,Agriculture,South,A,150000
+L006,OceanWave Shipping,Energy,Coastal,BB,980000
+L007,NextGen IT Solutions,IT,Urban,AAA,200000
+L008,SolarGrid Power,Energy,Coastal,A,750000
+L009,Prime Textiles,Manufacturing,North,B,670000
+L010,UrbanHomes Realty,Construction,East,C,1250000
+L011,FreshFarm Organics,Agriculture,West,B,320000
+L012,AlphaFinance Corp,Finance,Urban,AA,400000
+L013,BlueStar Mobility,Automobile,South,BBB,550000
+L014,RiverCement Works,Steel-Cement,Coastal,BB,1400000
+L015,WindCraft Energy,Energy,North,A,820000
+L016,Innovatech Systems,IT,Urban,AAA,300000
+L017,HillTop Mines,Manufacturing,West,C,1050000
+L018,Greenseed Agro,Agriculture,South,B,410000
+L019,Skyline Developers,Construction,North,AA,900000
+L020,National Oil & Gas,Oil & Gas,Coastal,BB,1600000

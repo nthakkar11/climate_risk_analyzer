@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>{{ portfolio.bank_name }} - Climate Risk Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; font-size: 12px; margin: 30px; }
+        h2, h3 { color: #333; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        table, th, td { border: 1px solid #ddd; }
+        th, td { padding: 6px; text-align: center; }
+    </style>
+</head>
+<body>
+    <h2>{{ portfolio.bank_name }} - Climate Risk Report</h2>
+    <p>Date: {{ portfolio.uploaded_at }}</p>
+
+    <h3>1. Risk Summary</h3>
+    <img src="data:image/png;base64,{{ risk_chart }}" width="400"><br><br>
+    <img src="data:image/png;base64,{{ sector_chart }}" width="500">
+
+    <h3>2. Loan Details</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Loan ID</th><th>Borrower</th><th>Sector</th>
+                <th>Region</th><th>Credit</th><th>Risk</th><th>Category</th>
+                <th>Emissions</th><th>Loss</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for loan in loans %}
+            <tr>
+                <td>{{ loan.loan_id }}</td>
+                <td>{{ loan.borrower }}</td>
+                <td>{{ loan.sector }}</td>
+                <td>{{ loan.region }}</td>
+                <td>{{ loan.credit_rating }}</td>
+                <td>{{ loan.risk_score|floatformat:2 }}</td>
+                <td>{{ loan.risk_category }}</td>
+                <td>{{ loan.financed_emissions|floatformat:2 }}</td>
+                <td>{{ loan.potential_loss|floatformat:2 }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

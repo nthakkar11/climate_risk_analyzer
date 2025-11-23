@@ -1,0 +1,11 @@
+loanId,borrower,sector,region,creditRating,loanAmount,risk_score
+L001,Adani Power,Coal Power,Coastal,BB,5000,0.82
+L002,TCS,IT,Urban,AAA,1500,0.2
+L003,JSW Steel,Steel,Industrial,BBB,5000,0.65
+L004,Infosys,IT,Urban,AA,2500,0.3
+L005,ONGC,Oil & Gas,Coastal,A,4000,0.7
+L006,NTPC,Power Generation,Coastal,BBB,5500,0.75
+L007,HDFC Bank,Finance,Urban,AAA,1800,0.25
+L008,BHEL,Engineering,Industrial,BBB,3600,0.6
+L009,Reliance Energy,Energy,Coastal,A,4800,0.72
+L010,Wipro,IT,Urban,AA,2000,0.28

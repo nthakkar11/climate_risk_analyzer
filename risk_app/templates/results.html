@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>📊 Portfolio Results - {{ portfolio.bank_name }}</h3>
+
+<div class="text-end mb-3">
+  <a href="{% url 'export_pdf' portfolio.id %}" class="btn btn-outline-danger">
+    📄 Download PDF Report
+  </a>
+</div>
+
+<div class="mt-4">
+  <h5>Risk Distribution</h5>
+  <img src="data:image/png;base64,{{ risk_chart }}" class="img-fluid rounded shadow mb-4">
+</div>
+
+<div class="mt-4">
+  <h5>Average Risk by Sector</h5>
+  <img src="data:image/png;base64,{{ sector_chart }}" class="img-fluid rounded shadow mb-4">
+</div>
+
+
+<h5 class="mt-5">Detailed Loan Analysis</h5>
+<table class="table table-striped mt-3">
+  <thead>
+    <tr>
+      <th>Loan ID</th>
+      <th>Borrower</th>
+      <th>Sector</th>
+      <th>Region</th>
+      <th>Credit Rating</th>
+      <th>Risk Score</th>
+      <th>Risk Category</th>
+      <th>Financed Emissions</th>
+      <th>Potential Loss</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for loan in loans %}
+    <tr>
+      <td>{{ loan.loan_id }}</td>
+      <td>{{ loan.borrower }}</td>
+      <td>{{ loan.sector }}</td>
+      <td>{{ loan.region }}</td>
+      <td>{{ loan.credit_rating }}</td>
+      <td>{{ loan.risk_score|floatformat:2 }}</td>
+      <td>{{ loan.risk_category }}</td>
+      <td>{{ loan.financed_emissions|floatformat:2 }}</td>
+      <td>{{ loan.potential_loss|floatformat:2 }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
+
+<div style="text-align:center; margin-top:30px;">
+  <a href="{% url 'upload_portfolio' %}" 
+     class="btn btn-primary" 
+     style="background-color:#007bff; color:white; padding:10px 20px; border-radius:6px; text-decoration:none;">
+     ⬅ Back to Home / Upload New Data
+  </a>
+</div>

@@ -1,0 +1,16 @@
+loanId,borrower,sector,region,creditRating,loanAmount
+L011,AgroPlus Ltd,Agriculture,West,B,750000
+L012,InfraWorks Pvt Ltd,Construction,North,A,1250000
+L013,AutoMobility Inc,Automobile,South,A,900000
+L014,SteelCore Ltd,Steel-Cement,East,C,650000
+L015,PowerGrid Energy,Energy,South,B,1100000
+L016,SunGrow Foods,Agriculture,North,A,800000
+L017,TechBuild Infra,Construction,West,B,970000
+L018,MetalWorks Pro,Manufacturing,East,B,1150000
+L019,HydroNova Power,Energy,North,C,880000
+L020,UrbanEstate Developers,Construction,South,B,1320000
+L021,GreenLine Foods,Agriculture,East,A,720000
+L022,AutoCraft Motors,Automobile,West,B,940000
+L023,BlueSky Cement,Steel-Cement,South,C,670000
+L024,IndusManufacture,Manufacturing,North,B,1080000
+L025,BuildRight Infra,Construction,East,A,1240000

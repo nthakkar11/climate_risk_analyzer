@@ -1,0 +1,11 @@
+loanId,borrower,sector,region,creditRating,loanamount
+L001,ABC Industries,Manufacturing,South,A,1200000
+L002,XYZ Pvt Ltd,Energy,North,B,900000
+L003,Omega Corp,Construction,East,A,750000
+L004,Delta Enterprises,Agriculture,West,C,600000
+L005,Future Infra,Steel-Cement,North,B,1100000
+L006,GreenLeaf Foods,Agriculture,South,A,500000
+L007,BlueStar Motors,Automobile,East,B,850000
+L008,HydroBuild,Energy,West,C,950000
+L009,UrbanHomes,Construction,South,B,1250000
+L010,MetalWorks,Manufacturing,North,A,1000000
